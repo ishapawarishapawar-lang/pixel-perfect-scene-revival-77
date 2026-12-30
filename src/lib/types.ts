@@ -103,8 +103,10 @@ export interface ProgressReport {
   summary: string;
   reached: number;
   challenges: string;
-  status: "Submitted" | "Reviewed";
+  nextPlan: string;
+  status: "Submitted" | "Reviewed" | "Returned";
   reviewNote: string;
+  version: number;
 }
 
 export type ExpenseStatus = "Reported" | "Under Review" | "Accepted" | "Queried";

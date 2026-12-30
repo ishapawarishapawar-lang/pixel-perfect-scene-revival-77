@@ -1,10 +1,10 @@
 import type { Course, Opportunity, Role, State } from "./types";
 
-/** Listings are public once published, unless the administrator has rejected them. */
+/** Listings are public only after the company publishes them and the administrator approves them (PRD PUB-02). */
 export const isPublicOpp = (o: Opportunity): boolean =>
-  (o.status === "Open" || o.status === "Closed") && o.moderation !== "Rejected";
+  (o.status === "Open" || o.status === "Closed") && o.moderation === "Approved";
 
-export const isPublicCourse = (c: Course): boolean => c.published && c.moderation !== "Rejected";
+export const isPublicCourse = (c: Course): boolean => c.published && c.moderation === "Approved";
 
 export const publicOpps = (db: State): Opportunity[] => db.opportunities.filter(isPublicOpp);
 export const publicCourses = (db: State): Course[] => db.courses.filter(isPublicCourse);

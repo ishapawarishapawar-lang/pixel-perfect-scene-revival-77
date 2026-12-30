@@ -27,7 +27,7 @@ const STATUS_TONE: Record<string, Tone> = {
   "More Information Required": "warning", Waitlisted: "warning", Queried: "warning", Delayed: "warning",
   "Closure Requested": "warning", "In Progress": "brand", "Under Review": "brand", Submitted: "brand", Reported: "brand",
   Uploaded: "brand", Shortlisted: "teal", Subsidised: "teal", Rejected: "danger", "Not Selected": "danger",
-  Dropped: "danger", Absent: "danger", Deactivated: "danger",
+  Dropped: "danger", Returned: "warning", Withdrawn: "neutral", Absent: "danger", Deactivated: "danger",
 };
 
 export const toneFor = (status: string): Tone => STATUS_TONE[status] ?? "neutral";

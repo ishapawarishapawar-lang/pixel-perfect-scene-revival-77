@@ -233,7 +233,7 @@ const projects: Project[] = [
       { id: "ms-5", title: "End-line assessment and final report", due: "2027-11-15", status: "Not Started" },
     ],
     reports: [
-      { id: "rep-1", date: "2026-12-20", period: "December 2026", summary: "Agreements signed with all ten schools. Baseline assessment tools finalised and four schools assessed.", reached: 430, challenges: "Two schools need electrical repairs before installation.", status: "Reviewed", reviewNote: "Noted. Please share the repair estimate." },
+      { id: "rep-1", date: "2026-12-20", period: "December 2026", summary: "Agreements signed with all ten schools. Baseline assessment tools finalised and four schools assessed.", reached: 430, challenges: "Two schools need electrical repairs before installation.", nextPlan: "Complete the baseline in the remaining six schools and begin equipment installation.", status: "Reviewed", reviewNote: "Noted. Please share the repair estimate.", version: 1 },
     ],
     expenses: [
       { id: "exp-1", date: "2026-12-10", head: "Programme staff", amount: 120000, note: "Project coordinator and two field facilitators", status: "Accepted" },

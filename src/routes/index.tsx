@@ -4,7 +4,7 @@ import { CourseCard, OpportunityCard } from "@/components/portal/cards";
 import { FocusAreas, HeroPreview, HowSteps, ImpactStats, RolesGrid, SectionTitle, TrustGrid } from "@/components/portal/home-sections";
 import { Container, PublicLayout } from "@/components/portal/site";
 import { Button } from "@/components/ui/button";
-import { seatsLeft } from "@/lib/actions";
+import { seatsLeft } from "@/lib/course-actions";
 import { publicCourses, publicOpps } from "@/lib/selectors";
 import { seo } from "@/lib/seo";
 import { useDb } from "@/lib/store";
